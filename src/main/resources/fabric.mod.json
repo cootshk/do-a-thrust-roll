@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "do-a-thrust-roll",
+  "version": "${version}",
+  "name": "Do a Thrust Roll",
+  "description": "Small Mixin so that you can always thrust in Do a Barrel Roll.",
+  "authors": [ "Cootshk" ],
+  "contact": {
+    "discord": "https://discord.gg/JxwyaqQXXY"
+  },
+  "license": "GPL-3.0",
+  "environment": "client",
+  "mixins": [
+    "do-a-thrust-roll.mixins.json"
+  ],
+  "depends": {
+    "do_a_barrel_roll": "*"
+  },
+  "recommends": {
+    "modmenu-badges-lib": "*"
+  },
+  "icon": "assets/do-a-thrust-roll/icon.png",
+  "custom": {
+    "modmenu": {
+      "parent": {
+        "id": "do_a_barrel_roll"
+      },
+      "links": {
+        "modmenu.discord": "https://discord.gg/JxwyaqQXXY"
+      }
+    },
+    "mcb": [
+      {
+        "name": "Mixin",
+        "labelColor": -1842205,
+        "fillColor": -10000114,
+        "outlineColor": -8226032
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.cootshk.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinDoABarrelRoll",
+    "MixinModConfig",
+    "MixinYACLImplementation"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
